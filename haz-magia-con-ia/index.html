@@ -259,6 +259,7 @@
         .outcomes-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; }
         @media (min-width: 700px) { .outcomes-grid { grid-template-columns: repeat(2, 1fr); } }
         @media (min-width: 1000px) { .outcomes-grid { grid-template-columns: repeat(3, 1fr); } }
+        @media (min-width: 1000px) { .outcomes-grid.four { grid-template-columns: repeat(4, 1fr); } }
         .outcome-card { padding: 1.75rem; border-radius: var(--r-md); background: var(--paper); border: 1px solid rgba(15,20,25,.06); transition: all 250ms var(--ease); }
         .outcome-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: rgba(123,63,158,.20); }
         .outcome-num { font-family: 'Playfair Display', Georgia, serif; font-size: 2rem; font-weight: 700; background: var(--gradient-brand); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; line-height: 1; margin-bottom: .65rem; }
@@ -496,6 +497,40 @@
                     <p class="lead">Casi todos ya usamos alguna IA en el día a día, pero por ensayo y error: sin método, sin verificar lo que responde y, muchas veces, compartiendo información que no debería salir de nuestro equipo.</p>
                     <p>Haz Magia con IA es la tercera versión del curso que SimAcademy impartió en 2026 como <em>Haz Magia con Claude</em>. Conserva lo que lo distingue: <strong>profundidad en una sola plataforma</strong>. Toda la práctica se hace en Claude, que funciona como columna del curso. Lo nuevo es que cada sesión incluye un <strong>puente</strong>: el mismo concepto en ChatGPT, Gemini o Copilot, para que lo lleves a la herramienta que usa tu institución.</p>
                     <p>La progresión va de lo simple a lo complejo: prompts bien hechos → proyectos con contexto → conectores a tus herramientas → artefactos y páginas → delegar trabajo → agentes, tareas programadas y herramientas propias. Todo gira alrededor de <strong>un problema real tuyo</strong> que resuelves pieza por pieza, de la primera a la última sesión.</p>
+                    <p class="lead"><strong>No sales solo sabiendo usar herramientas: sales con algo funcionando en tu trabajo y un plan para llevarlo a tu equipo.</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CUATRO HILOS -->
+        <section class="section outcomes reveal" id="hilos" aria-labelledby="threads-title">
+            <div class="container">
+                <div class="section-title">
+                    <span class="section-eyebrow">Cuatro hilos</span>
+                    <h2 id="threads-title">Más que aprender a usar la herramienta</h2>
+                    <p>La progresión técnica da la estructura, pero en cada una de las ocho sesiones corren cuatro hilos en paralelo. No son clases aparte: se trabajan en la práctica, en la pregunta de cierre y en cada tarea.</p>
+                </div>
+                <div class="outcomes-grid four">
+                    <article class="outcome-card">
+                        <div class="outcome-num">1</div>
+                        <h3>Usar la IA</h3>
+                        <p>De un prompt bien hecho a agentes y herramientas propias, con demostración guiada y práctica con retroalimentación inmediata.</p>
+                    </article>
+                    <article class="outcome-card">
+                        <div class="outcome-num">2</div>
+                        <h3>Tu campo</h3>
+                        <p>Un problema real de tu especialidad que crece sesión a sesión hasta convertirse en tu proyecto final.</p>
+                    </article>
+                    <article class="outcome-card">
+                        <div class="outcome-num">3</div>
+                        <h3>Criterio</h3>
+                        <p>Cuándo confiar, cuándo verificar y cuándo no usar la IA: privacidad, datos sensibles, sesgos y ejercicios en los que la IA falla a propósito.</p>
+                    </article>
+                    <article class="outcome-card">
+                        <div class="outcome-num">4</div>
+                        <h3>Liderar la implementación</h3>
+                        <p>Cómo llevar lo que construyes a tu equipo o institución: reglas de uso, riesgos, retroalimentación y un plan de implementación.</p>
+                    </article>
                 </div>
             </div>
         </section>
@@ -553,6 +588,7 @@
                     </article>
                 </div>
                 <p class="audience-disclaimer">No es un curso de programación ni hace falta experiencia previa con IA. Antes de la primera sesión no hay lecturas ni tareas: solo una lista de verificación técnica (cuenta de Claude Pro activa, app de escritorio instalada y ajustes de privacidad revisados).</p>
+                <p class="audience-disclaimer"><strong>Diagnóstico de entrada.</strong> Al inscribirte te preguntamos, en unos cinco minutos, tu especialidad y rol, el tipo de institución donde trabajas, qué plataformas de IA usas o permite tu institución, tu experiencia previa y un problema de tu trabajo que te gustaría resolver. Con eso asignamos tu ruta y preparamos casos cercanos a tu grupo. No es trabajo previo: es parte de inscribirse.</p>
                 <div class="objection-video">
                     <h3>«Yo no soy programador»</h3>
                     <p>La objeción número uno, contestada por el facilitador en 17 segundos.</p>
@@ -572,7 +608,7 @@
                 <div class="section-title">
                     <span class="section-eyebrow">Programa</span>
                     <h2 id="program-title">Seis sesiones, un proyecto que crece</h2>
-                    <p>Cada sesión de 3 horas es para hacer, no para escuchar: demostración guiada, práctica por ruta con acompañamiento y un puente a otras plataformas. Después de cada sesión hay material breve (lectura o video corto) y una tarea que agrega una pieza a tu proyecto final.</p>
+                    <p>Cada sesión de 3 horas es práctica deliberada en vivo, con un andamiaje que se va retirando: el facilitador lo demuestra, tú lo practicas acompañado en tu ruta y luego lo resuelves solo en la tarea. Cada sesión cierra con un puente a otras plataformas. Después de cada sesión hay material breve (lectura o video corto) y una tarea que agrega una pieza a tu proyecto final.</p>
                 </div>
                 <div class="weeks-list">
                     <details class="week-item" open>
@@ -633,8 +669,8 @@
                         <span class="week-num">7</span>
                         <summary><span><span class="week-pre">S7 · Oficina (opcional) y S8 · Cierre</span>Proyecto final y presentación</span></summary>
                         <div class="week-body">
-                            <p>Después de S6 hay tres semanas para integrar las piezas en tu proyecto final (incluye Semana Santa, sin sesiones). A la mitad, una <strong>sesión de oficina opcional</strong> para resolver dudas con tu propio trabajo; no se graba ni cuenta para la asistencia. El proyecto se entrega en Moodle 72 horas antes de S8.</p>
-                            <div class="week-outcome"><strong>S8</strong><span>Presentas tu proyecto, recibes retroalimentación y te llevas el mapa de equivalencias entre plataformas.</span></div>
+                            <p>Después de S6 hay tres semanas para integrar las piezas en tu proyecto final (incluye Semana Santa, sin sesiones). A la mitad, una <strong>sesión de oficina opcional</strong> para resolver dudas con tu propio trabajo; no se graba ni cuenta para la asistencia. El proyecto se entrega en Moodle 72 horas antes de S8 e incluye la herramienta publicada y un <strong>plan breve de implementación</strong>: con quién la usarás, qué riesgos tiene, qué necesitas de tu institución y cómo sabrás si funcionó.</p>
+                            <div class="week-outcome"><strong>S8</strong><span>Presentas tu proyecto y tu plan de implementación, recibes retroalimentación y te llevas el mapa de equivalencias entre plataformas.</span></div>
                         </div>
                     </details>
                 </div>
@@ -888,7 +924,7 @@
                     </details>
                     <details class="faq-item">
                         <summary>¿Hay que hacer algo antes de la primera sesión?</summary>
-                        <p>No hay lecturas ni tareas previas. Solo te pedimos revisar una lista técnica: cuenta de Claude Pro activa, app de escritorio instalada y ajustes de privacidad revisados. Así la primera sesión empieza a trabajar desde el minuto uno.</p>
+                        <p>No hay lecturas ni tareas previas. Al inscribirte respondes un diagnóstico de cinco minutos y antes de empezar revisas una lista técnica: cuenta de Claude Pro activa, app de escritorio instalada y ajustes de privacidad revisados. Así la primera sesión empieza a trabajar desde el minuto uno.</p>
                     </details>
                     <details class="faq-item">
                         <summary>¿Cuánto tiempo necesito por semana?</summary>
@@ -896,7 +932,7 @@
                     </details>
                     <details class="faq-item">
                         <summary>¿Qué necesito para obtener la constancia?</summary>
-                        <p>Asistir al menos a <strong>6 de las 7 sesiones obligatorias</strong> (las seis temáticas y la presentación final), aprobar <strong>4 de las 5 tareas</strong> y entregar a tiempo un <strong>proyecto final aprobado</strong> por rúbrica. Una ausencia justificada se cubre con la grabación y un breve reporte. La constancia de aprovechamiento (36 h) se emite en Moodle después de la presentación final.</p>
+                        <p>Asistir al menos a <strong>6 de las 7 sesiones obligatorias</strong> (las seis temáticas y la presentación final), aprobar <strong>4 de las 5 tareas</strong> y entregar a tiempo un <strong>proyecto final aprobado</strong> por rúbrica (herramienta publicada, documento breve y plan de implementación). Una ausencia justificada se cubre con la grabación y un breve reporte. La constancia de aprovechamiento (36 h) se emite en Moodle después de la presentación final.</p>
                     </details>
                     <details class="faq-item">
                         <summary>¿Qué pasa si un grupo no se llena?</summary>
